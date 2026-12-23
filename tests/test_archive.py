@@ -117,3 +117,10 @@ class Snapshot(unittest.TestCase):
         for path in [out, self.root / "internal.html"]:
             self.assertNotEqual(subprocess.run(cmd + [str(path)], capture_output=True).returncode, 0)
         self.assertFalse((self.root / "internal.html").exists())
+
+    def test_documentation_encoding(self):
+        root = Path(__file__).resolve().parents[1]
+        for name in ("README.md", "CHANGELOG.md", "amadeus-project-archivist/SKILL.md"):
+            with self.subTest(document=name):
+                text = (root / name).read_text(encoding="utf-8")
+                self.assertNotIn("\ufffd", text)

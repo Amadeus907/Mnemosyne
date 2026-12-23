@@ -64,6 +64,11 @@ For an authorized handoff, ask Codex to write a project memory and file index in
 - The manifest records relative names, sizes and SHA-256 hashes. Anyone able to replace the ZIP can also replace its manifest. Verify provenance separately. Only inspect trusted archives with adequate disk and memory limits.
 - The CLI makes no network requests. Review your AI service's data policy before using Codex on sensitive projects.
 
+## Contributors
+
+- [Amadeus907](https://github.com/Amadeus907) created the project, defined the research workflow and maintains Mnemosyne.
+- [OpenAI Codex](https://openai.com/codex/) assisted with implementation, testing, documentation and release preparation.
+
 ## Development
 
 Run `python -B -m unittest discover -s tests -v`. The workflow targets Windows and Linux. Contributions should include a synthetic regression case and preserve the read-only default.
