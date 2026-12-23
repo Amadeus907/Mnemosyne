@@ -1,0 +1,4 @@
+interface:
+  display_name: "Mnemosyne"
+  short_description: "Trace research results and verify project snapshots"
+  default_prompt: "Use $amadeus-project-archivist to inventory this project read-only and trace key results to their inputs."
