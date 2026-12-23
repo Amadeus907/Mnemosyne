@@ -1,6 +1,6 @@
 # Mnemosyne
 
-**v1.0.0** ¡¤ Python 3.10+ ¡¤ MIT ¡¤ [Release notes](CHANGELOG.md)
+**v1.0.0** Â· Python 3.10+ Â· MIT Â· [Release notes](CHANGELOG.md)
 
 **Return to a research project months later and reproduce the result.**
 
